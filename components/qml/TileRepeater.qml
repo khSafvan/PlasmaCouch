@@ -31,16 +31,16 @@ FocusScope {
 
     property real columns: {
         if (view.Window && view.Window.window) {
-            var v = root.compactMode ? 7.5 : 5.5;
+            var v = 5.5;
             switch (true) {
                 case (view.Window.window.width <= 1280 && view.Window.window.width > 1024):
-                    v = root.compactMode ? 6.5 : 4.5;
+                    v = 4.5;
                     break;
                 case (view.Window.window.width <= 1024 && view.Window.window.width > 800):
-                    v = root.compactMode ? 5.5 : 3.5;
+                    v = 3.5;
                     break;
                 case (view.Window.window.width <= 800):
-                    v = root.compactMode ? 4.5 : 2.5;
+                    v = 2.5;
                     break;
             }
             return v;
@@ -54,7 +54,6 @@ FocusScope {
     property alias cellHeight: view.cellHeight
     readonly property real screenRatio: view.Window.window ? view.Window.window.width / view.Window.window.height : 1.6
 
-    property bool compactMode: false
     property Item navigationUp
     property Item navigationDown
 
@@ -90,7 +89,7 @@ FocusScope {
             leftMargin: -Kirigami.Units.largeSpacing
         }
         readonly property int cellWidth: root.width / columns + (Kirigami.Units.gridUnit / 1)
-        property int cellHeight: root.compactMode ? cellWidth + Kirigami.Units.gridUnit * 2 : cellWidth * 0.75
+        property int cellHeight: cellWidth * 0.75
         property int currentIndex: 0
         property alias count: repeater.count
         property alias model: repeater.model
