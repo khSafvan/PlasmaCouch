@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2020 Bart Ribbers <bribbers@disroot.org>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+[Desktop Entry]
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/plasma-dbus-run-session-if-needed ${CMAKE_INSTALL_FULL_BINDIR}/plasma-bigscreen-wayland-dev
+DesktopNames=KDE
+Name=Plasma Bigscreen (Development)
+Comment=Plasma Bigscreen by KDE
+Comment[ar]=بلازما الشاشة الكبيرة بواسطة كِيدِي
+Comment[az]=KDE tərəfindən Plasma Böyük Ekran
+Comment[bg]=Plasma Bigscreen от KDE
+Comment[ca]=Plasma Bigscreen, creat per la comunitat KDE
+Comment[ca@valencia]=Plasma Bigscreen, creat per la comunitat KDE
+Comment[cs]=Plasma Bigscreen od KDE
+Comment[de]=Plasma Bigscreen von KDE
+Comment[el]=Plasma Bigscreen από το KDE
+Comment[en_GB]=Plasma Bigscreen by KDE
+Comment[eo]=Plasma Grandekrano de KDE
+Comment[es]=Plasma Bigscreen por KDE
+Comment[et]=KDE loodud Plasma suurekraan
+Comment[eu]=Plasmaren Bigscreen, KDEk egina
+Comment[fi]=Plasma Bigscreen KDE:ltä
+Comment[fr]=Grand écran de Plasma par KDE
+Comment[gl]=Plasma Bigscreen, de KDE.
+Comment[he]=פלזמה למסכים גדולים מבית KDE
+Comment[hi]=केडीई द्वारा प्लाज़्मा बिगस्क्रीन
+Comment[hu]=Plasma Bigscreen a KDE-től
+Comment[ia]=Plasma Bigscreen per KDE
+Comment[id]=Plasma Bigscreen oleh KDE
+Comment[it]=Plasma Bigscreen by KDE
+Comment[ka]=Plasma დიდ ეკრანზე, KDE-სგან
+Comment[ko]=KDE Plasma 큰 화면
+Comment[lv]=„Plasma Bigscreen“ no KDE
+Comment[nl]=Plasma Bigscreen door KDE
+Comment[nn]=Plasma Bigscreen frå KDE
+Comment[pa]=KDE ਵਲੋਂ ਪਲਾਜ਼ਮਾ ਬਿੱਗਸਕਰੀਨ
+Comment[pl]=Duży Ekran Plazmy stworzony przez KDE
+Comment[pt]=Plasma para Grande Ecrã do KDE
+Comment[pt_BR]=Plasma Bigscreen do KDE
+Comment[ru]=KDE Plasma Bigscreen
+Comment[sa]=केडीई द्वारा प्लाज्मा बिगस्क्रीन्
+Comment[sk]=Plasma Bigscreen od KDE
+Comment[sl]=Veliki zaslon Plasma v KDE
+Comment[sv]=Plasma storbildsskärm av KDE
+Comment[tr]=KDE tarafından yapılan Plasma Büyük Ekran
+Comment[uk]=Плазма для великих екранів від KDE
+Comment[zh_CN]=KDE Plasma 大屏幕
+Comment[zh_TW]=來自 KDE 的 Plasma 大螢幕
+X-KDE-PluginInfo-Version=${PROJECT_VERSION}
